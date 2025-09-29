@@ -1,0 +1,4 @@
+Acme Corp Privacy Notice
+We collect your name and email to provide service provision and customer support.
+We also use device id and IP address for security and fraud detection.
+Marketing may use email for personalization.

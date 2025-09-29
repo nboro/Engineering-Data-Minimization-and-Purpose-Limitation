@@ -1,7 +1,7 @@
-# Privacy DM and PL Verification Pipeline
+# Engineering Data Minimization and Purpose Limitation Pipeline
 
 Purpose
-This repository provides an initial implementation blueprint for verifying Data Minimization and Purpose Limitation by aligning claims in privacy-related artifacts with observations from source code. It contains three components: Artifact Extractor, Code Extractor, and Alignment Assessor.
+This repository provides an initial implementation blueprint for verifying Data Minimization and Purpose Limitation by aligning claims in privacy-related artifacts with observations from source code. It contains three components: Artifact Extractor, Code Extractor and Alignment Assessor.
 
 Overview
 - Artifact Extractor parses privacy-related artifacts and normalizes declared data categories and processing purposes.

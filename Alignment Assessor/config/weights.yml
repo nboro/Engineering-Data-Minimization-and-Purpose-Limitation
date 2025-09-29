@@ -1,0 +1,6 @@
+
+w_accessed_required: 1.0
+w_accessed_not_declared: -1.0
+w_declared_not_accessed: -0.5
+similarity_backend: rapidfuzz
+similarity_model: sentence-transformers/all-MiniLM-L6-v2

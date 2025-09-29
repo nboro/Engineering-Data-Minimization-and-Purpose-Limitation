@@ -1,0 +1,2 @@
+{"module_id": "support", "language": "py", "data_accesses": [{"symbol": "email", "category": "personal"}], "purposes": [{"name": "customer support", "confidence": 0.9}], "relations": [["personal", "customer support"]]}
+{"module_id": "security", "language": "py", "data_accesses": [{"symbol": "ip address", "category": "pseudonymous"}, {"symbol": "device id", "category": "pseudonymous"}], "purposes": [{"name": "security", "confidence": 0.8}], "relations": [["pseudonymous", "security"]]}

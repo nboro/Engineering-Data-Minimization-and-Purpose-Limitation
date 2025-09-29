@@ -1,0 +1,7 @@
+
+category_aliases:
+  ip: ["ip", "ip address", "ipaddress"]
+  device id: ["device id","device_id","device-id"]
+purpose_aliases:
+  customer support: ["support","helpdesk"]
+  service provision: ["service","provide service","deliver service"]
